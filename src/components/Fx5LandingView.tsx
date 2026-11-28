@@ -119,7 +119,7 @@ const COPY: Record<Language, Copy> = {
       "Ópticas y discos duros no incluidos. Precios por jornada, IVA no incluido; los rodajes de varios días se presupuestan según calendario.",
     shippingTitle: "Alquiler en Alicante y envío a toda España",
     shipping: [
-      "En la provincia de Alicante entregamos la cámara en set y la recogemos al terminar. Si ruedas en otro punto de España, te la enviamos y coordinamos la devolución para que llegue a tiempo a tu primera jornada.",
+      "En la provincia de Alicante entregamos la cámara en set y la recogemos al terminar. Si ruedas en otro punto de España, te la enviamos en 24-48 horas y coordinamos la devolución para que llegue a tiempo a tu primera jornada.",
       "Dinos la localización y las fechas de rodaje al pedir presupuesto y te confirmamos disponibilidad, plazos y coste del envío.",
     ],
     faqTitle: "Preguntas frecuentes",
@@ -132,7 +132,7 @@ const COPY: Record<Language, Copy> = {
       },
       {
         q: "¿Enviáis la FX5 fuera de Alicante?",
-        a: "Sí, a cualquier punto de España. En la provincia de Alicante la entregamos y recogemos en set; al resto la enviamos y coordinamos la devolución. El coste depende del destino y las fechas.",
+        a: "Sí, a cualquier punto de España. En la provincia de Alicante la entregamos y recogemos en set; al resto la enviamos en 24-48 horas y coordinamos la devolución. El coste depende del destino y las fechas.",
       },
       {
         q: "¿Qué incluye el alquiler?",
@@ -205,7 +205,7 @@ const COPY: Record<Language, Copy> = {
       "Lenses and hard drives not included. Daily rates excluding VAT; multi-day shoots are quoted to your schedule.",
     shippingTitle: "Rental in Alicante, shipping across Spain",
     shipping: [
-      "In the Alicante province we deliver the camera to your set and collect it after wrap. If you are shooting anywhere else in Spain, we ship it to you and arrange the return so it arrives in time for your first shooting day.",
+      "In the Alicante province we deliver the camera to your set and collect it after wrap. If you are shooting anywhere else in Spain, we ship it to you within 24-48 hours and arrange the return so it arrives in time for your first shooting day.",
       "Send us your location and shooting dates with your quote request and we will confirm availability, timing and shipping cost. Quotes and communication in English.",
     ],
     faqTitle: "FAQ",
@@ -218,7 +218,7 @@ const COPY: Record<Language, Copy> = {
       },
       {
         q: "Do you ship the FX5 outside Alicante?",
-        a: "Yes, anywhere in Spain. In the Alicante province we deliver and collect on set; elsewhere we ship it and arrange the return. Cost depends on destination and dates.",
+        a: "Yes, anywhere in Spain. In the Alicante province we deliver and collect on set; elsewhere we ship it within 24-48 hours and arrange the return. Cost depends on destination and dates.",
       },
       {
         q: "What is included in the rental?",
