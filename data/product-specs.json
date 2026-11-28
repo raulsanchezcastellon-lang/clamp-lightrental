@@ -348,5 +348,18 @@
   ],
   "manfrotto-sandbag-10kg": [
     "Weight: 10 kg (filled)"
+  ],
+  "sony-fx5": [
+    "Weight: 734 g (body with battery and card)",
+    "Dimensions: 132 × 79 × 87 mm (body)",
+    "Sensor: Full frame 35.9 × 24.0 mm · Stacked Exmor RS CMOS · 16.6 MP",
+    "Recording: 5K open gate up to 60p · 4.5K up to 120p · FHD up to 240p",
+    "Codecs: X-OCN (16-bit RAW) · XAVC HS · XAVC S · XAVC S-I",
+    "Base ISO: 800 / 4,000 / 12,800",
+    "Dynamic range: 15+ stops (S-Log3)",
+    "Lens mount: Sony E-mount · PL with optional Tilta Nucleus adapter",
+    "Media: 2 slots · CFexpress Type A / SDXC",
+    "In the box: Sony FX5 · Tilta cage · Charger · 2× NP-SA100 battery · 2× 200 GB CFexpress Type A card · CFexpress Type A card reader",
+    "Option: Tilta Nucleus PL to E adapter + Nano II dual-motor kit (focus and iris) · Kit with adapter 310 €/day"
   ]
 }
