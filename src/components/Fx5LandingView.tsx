@@ -44,6 +44,8 @@ type Copy = {
   faqTitle: string;
   faq: (dayRate: number, plRate: number) => Array<{ q: string; a: string }>;
   areaServed: string;
+  ctaEyebrow: string;
+  ctaTitle: string;
   unitText: string;
 };
 
@@ -148,6 +150,8 @@ const COPY: Record<Language, Copy> = {
       },
     ],
     areaServed: "España",
+    ctaEyebrow: "¿Ruedas con la FX5?",
+    ctaTitle: "Envíanos tus fechas y localización.",
     unitText: "día",
   },
   en: {
@@ -234,6 +238,8 @@ const COPY: Record<Language, Copy> = {
       },
     ],
     areaServed: "Spain",
+    ctaEyebrow: "Shooting with the FX5?",
+    ctaTitle: "Send us your dates and location.",
     unitText: "day",
   },
 };
@@ -490,7 +496,7 @@ export default async function Fx5LandingView({ lang }: { lang: Language }) {
           </div>
         </section>
       </main>
-      <ContactCta />
+      <ContactCta eyebrow={c.ctaEyebrow} title={c.ctaTitle} />
       <Footer />
     </>
   );

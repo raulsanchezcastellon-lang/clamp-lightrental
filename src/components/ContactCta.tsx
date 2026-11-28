@@ -3,7 +3,14 @@
 import Link from "next/link";
 import { useLanguage } from "@/components/LanguageProvider";
 
-export default function ContactCta() {
+export default function ContactCta({
+  eyebrow,
+  title,
+}: {
+  /** Textos propios para una página concreta; si faltan, se usan los generales. */
+  eyebrow?: string;
+  title?: string;
+} = {}) {
   const { t, href } = useLanguage();
 
   return (
@@ -11,10 +18,10 @@ export default function ContactCta() {
       <div className="mx-auto flex max-w-[1600px] flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="text-xs font-black uppercase tracking-[0.18em] text-white/35">
-            {t("cta.eyebrow")}
+            {eyebrow ?? t("cta.eyebrow")}
           </p>
           <h2 className="mt-4 max-w-5xl text-3xl font-black uppercase leading-tight tracking-[0.02em] sm:text-4xl lg:text-5xl">
-            {t("cta.title")}
+            {title ?? t("cta.title")}
           </h2>
         </div>
         <Link
