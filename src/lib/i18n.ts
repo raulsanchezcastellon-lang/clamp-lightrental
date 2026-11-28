@@ -17,6 +17,7 @@ const ROUTE_PAIRS: Array<[es: string, en: string]> = [
   ["/pedido", "/en/order"],
   ["/alquiler-iluminacion-alicante", "/en/lighting-rental-alicante"],
   ["/alquiler-iluminacion-rodajes-cine", "/en/film-lighting-rental"],
+  ["/alquiler-sony-fx5", "/en/sony-fx5-rental"],
 ];
 
 /** Prefijos de rutas dinámicas: /producto/[slug] <-> /en/product/[slug]. */

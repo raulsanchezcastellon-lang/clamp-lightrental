@@ -9,6 +9,7 @@ import { createPageMetadata, SITE_URL } from "@/lib/seo";
 import { getPublicProductBySlug } from "@/lib/products";
 import { categoryLabel, localizePath, type Language } from "@/lib/i18n";
 import { parseSpecs } from "@/lib/specs";
+import { FX5_LANDING_PATH, FX5_PRODUCT_SLUG } from "@/components/Fx5LandingView";
 
 const COPY = {
   es: {
@@ -273,6 +274,20 @@ export default async function ProductPageView({ slug, lang }: { slug: string; la
               )}
             </div>
           </div>
+
+          {product.slug === FX5_PRODUCT_SLUG && (
+            <p className="mt-16 max-w-2xl border-t border-black/10 pt-10 text-base font-medium text-black/65">
+              <Link
+                href={localizePath(FX5_LANDING_PATH, lang)}
+                className="underline underline-offset-4 hover:no-underline"
+              >
+                {lang === "es"
+                  ? "Alquiler de Sony FX5 con envío a toda España"
+                  : "Sony FX5 rental with shipping across Spain"}
+              </Link>{" "}
+              →
+            </p>
+          )}
 
           {/* Confianza / servicio */}
           <div className="mt-16 max-w-2xl border-t border-black/10 pt-10">

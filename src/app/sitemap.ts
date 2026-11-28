@@ -11,6 +11,7 @@ const publicRoutes: Array<{ path: string; changeFrequency: ChangeFrequency; prio
   { path: "/", changeFrequency: "weekly", priority: 1 },
   { path: "/alquiler-iluminacion-alicante", changeFrequency: "monthly", priority: 0.95 },
   { path: "/alquiler-iluminacion-rodajes-cine", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/alquiler-sony-fx5", changeFrequency: "monthly", priority: 0.9 },
   { path: "/catalogo", changeFrequency: "weekly", priority: 0.95 },
   { path: "/store", changeFrequency: "weekly", priority: 0.75 },
   { path: "/about", changeFrequency: "monthly", priority: 0.8 },
