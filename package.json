@@ -18,12 +18,12 @@
     "dotenv": "^17.4.2",
     "jsonwebtoken": "^9.0.3",
     "mongodb": "^7.2.0",
-    "next": "16.4.2",
+    "next": "16.4.6",
     "prisma": "^5.21.1",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "resend": "^6.28.0",
-    "zod": "^4.3.6"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -32,7 +32,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
