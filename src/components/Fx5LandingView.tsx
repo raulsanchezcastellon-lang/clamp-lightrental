@@ -14,8 +14,8 @@ import { localizePath, type Language } from "@/lib/i18n";
  */
 export const FX5_PRODUCT_SLUG = "sony-fx5";
 export const FX5_LANDING_PATH = "/alquiler-sony-fx5";
-const FALLBACK_DAY_RATE = 250;
-const PL_ADAPTER_DAY_RATE = 60;
+const FALLBACK_DAY_RATE = 150;
+const PL_ADAPTER_DAY_RATE = 50;
 
 type Copy = {
   metaTitle: string;
