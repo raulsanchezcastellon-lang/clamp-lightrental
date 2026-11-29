@@ -121,49 +121,51 @@ export default async function ProductPageView({ slug, lang }: { slug: string; la
     image: product.image ? `${SITE_URL}${product.image}` : undefined,
   };
 
-  // Rental gear is described as a lease offer (price per day) made by the business,
-  // not as a product for sale, so Google doesn't treat it as a merchant listing.
-  // Only items listed for sale (consumables) keep the Product + Offer markup.
-  const productJsonLd =
-    product.listingType === "sale"
-      ? {
-          "@context": "https://schema.org",
-          ...productItem,
-          offers: {
-            "@type": "Offer",
-            url: productUrl,
-            priceCurrency: "EUR",
-            price: product.price || undefined,
-            availability: "https://schema.org/InStock",
-            seller: { "@id": `${SITE_URL}/#business` },
-          },
-        }
-      : {
-          "@context": "https://schema.org",
-          "@type": "Offer",
-          url: productUrl,
-          businessFunction: "http://purl.org/goodrelations/v1#LeaseOut",
-          availability: "https://schema.org/InStock",
-          offeredBy: { "@id": `${SITE_URL}/#business` },
-          areaServed: ["Alicante", "Murcia", "Comunidad Valenciana"],
-          priceSpecification: product.price
-            ? {
+  // Google's product snippets need a Product with "offers" (Offer nested inside the
+  // Product, never the other way round). Rentals are marked as a lease (LeaseOut) with
+  // a per-day price; items for sale keep a plain Offer. Without a price there is no
+  // valid offer, so no Product markup is emitted at all (avoids the Search Console error).
+  const productJsonLd = product.price
+    ? {
+        "@context": "https://schema.org",
+        ...productItem,
+        offers: isSale
+          ? {
+              "@type": "Offer",
+              url: productUrl,
+              price: product.price,
+              priceCurrency: "EUR",
+              availability: "https://schema.org/InStock",
+              seller: { "@id": `${SITE_URL}/#business` },
+            }
+          : {
+              "@type": "Offer",
+              url: productUrl,
+              price: product.price,
+              priceCurrency: "EUR",
+              businessFunction: "http://purl.org/goodrelations/v1#LeaseOut",
+              availability: "https://schema.org/InStock",
+              seller: { "@id": `${SITE_URL}/#business` },
+              areaServed: ["Alicante", "Murcia", "Comunidad Valenciana"],
+              priceSpecification: {
                 "@type": "UnitPriceSpecification",
                 price: product.price,
                 priceCurrency: "EUR",
                 unitCode: "DAY",
                 unitText: lang === "es" ? "día" : "day",
-              }
-            : undefined,
-          itemOffered: productItem,
-        };
+              },
+            },
+      }
+    : null;
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, "\\u003c") }}
-      />
+      {productJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, "\\u003c") }}
+        />
+      )}
       <Header />
       <main className="min-h-screen bg-[#f7f7f4] text-black">
         <div className="mx-auto max-w-6xl px-4 pb-20 pt-24 sm:px-6 sm:pt-24 lg:px-8 lg:pt-28">
