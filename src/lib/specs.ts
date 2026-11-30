@@ -49,6 +49,19 @@ const LABELS_ES: Record<string, string> = {
 
 /** Traducción de las coletillas habituales de los valores (los datos técnicos no cambian). */
 const VALUE_PHRASES_ES: Array<[RegExp, string]> = [
+  [/Safety chain/gi, "Cadena de seguridad"],
+  [/Soft case/gi, "Funda blanda"],
+  [/Light control skirt/gi, "Faldón de control de luz"],
+  [/\(barn doors\)/gi, "(viseras)"],
+  [/\bBarn doors\b/g, "Viseras"],
+  [/V-Lock 99 Wh battery/gi, "batería V-Lock de 99 Wh"],
+  [/\bCharger\b/g, "Cargador"],
+  [/silver \/ white/gi, "plata / blanco"],
+  [/white \/ black/gi, "blanco / negro"],
+  [/(\d+ mm) junior receiver/gi, "receptor junior de $1"],
+  [/(\d+ mm) baby spigot/gi, "espiga baby de $1"],
+  [/\btubes\b/gi, "tubos"],
+  [/(\d+) steps/gi, "$1 peldaños"],
   [/head with yoke/gi, "cabeza con horquilla"],
   [/head without yoke/gi, "cabeza sin horquilla"],
   [/\(head\)/gi, "(cabeza)"],
