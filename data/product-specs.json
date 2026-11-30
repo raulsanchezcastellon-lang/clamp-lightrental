@@ -361,5 +361,92 @@
     "Media: 2 slots · CFexpress Type A / SDXC",
     "In the box: Sony FX5 · Tilta cage · Charger · 2× NP-SA100 battery · 2× 200 GB CFexpress Type A card · CFexpress Type A card reader",
     "Option: Tilta Nucleus PL to E adapter + Nano II dual-motor kit (focus and iris) · Kit with adapter 200 €/day"
+  ],
+  "aputure-cf10-fresnel-barndoors": [
+    "Weight: 2.1 kg (fresnel) · 3.83 kg (barn doors)",
+    "Beam angle: 15° – 40° (spot / flood)",
+    "Compatible with: STORM 700x",
+    "In the box: CF10 Fresnel · CF10 Barn doors · Safety chain · Soft case"
+  ],
+  "aputure-cf7-fresnel-barndoors": [
+    "Weight: 1.35 kg (fresnel) · 0.95 kg (barn doors)",
+    "Beam angle: 15° – 45° (spot / flood)",
+    "Compatible with: STORM 400x",
+    "In the box: CF7 Fresnel · CF7 Barn doors · Carrying case"
+  ],
+  "aputure-lantern-90": [
+    "Weight: 2.59 kg",
+    "Dimensions: 90 × 90 × 70 cm (open)",
+    "Mount: Bowens",
+    "Compatible with: Bowens-mount fixtures",
+    "In the box: Lantern 90 · 1-stop diffusion · Light control skirt · Carrying bag"
+  ],
+  "v-lock-battery-pack-99wh-x4-charger": [
+    "Capacity: 99 Wh each",
+    "Mount: V-Lock",
+    "In the box: 4× V-Lock 99 Wh battery · Charger"
+  ],
+  "schuko-extension-cable-16a-10m": [
+    "Length: 10 m",
+    "Power: 16 A · 230 V",
+    "Outputs: 1× Schuko"
+  ],
+  "polyboard-1x1m-silver-white": [
+    "Size: 100 × 100 cm · silver / white"
+  ],
+  "polyboard-1x1m-white-black": [
+    "Size: 100 × 100 cm · white / black"
+  ],
+  "polyboard-2x1m-white-black": [
+    "Size: 200 × 100 cm · white / black"
+  ],
+  "flag-60x40cm": [
+    "Size: 60 × 40 cm",
+    "Mount: 16 mm baby spigot"
+  ],
+  "extra-fabric-12x12": [
+    "Size: 12 × 12' (3.6 × 3.6 m)",
+    "Compatible with: Modular frame 12x12'",
+    "In the box: 1 fabric of your choice (ask us for the available fabrics)"
+  ],
+  "extra-fabric-8x8": [
+    "Size: 8 × 8' (2.4 × 2.4 m)",
+    "Compatible with: Modular frame 8x8'",
+    "In the box: 1 fabric of your choice (ask us for the available fabrics)"
+  ],
+  "black-fabric-3x3m": [
+    "Size: 3 × 3 m"
+  ],
+  "black-fabric-3x4m": [
+    "Size: 3 × 4 m"
+  ],
+  "manfrotto-1004bac-master-stand": [
+    "Height: 124 – 366 cm",
+    "Max. load: 9 kg",
+    "Weight: 2.4 kg",
+    "Mount: 16 mm baby spigot"
+  ],
+  "combo-stand-with-wheels": [
+    "Mount: 28 mm junior receiver · 16 mm baby spigot",
+    "Wheels: swivel with brakes"
+  ],
+  "combo-light-stand": [
+    "Mount: 28 mm junior receiver · 16 mm baby spigot"
+  ],
+  "manfrotto-magic-arm-super-clamp": [
+    "Length: 53 cm",
+    "Max. load: 3 kg",
+    "In the box: Magic Arm · Super Clamp"
+  ],
+  "manfrotto-super-clamp-spigot": [
+    "Size: tubes Ø 13 – 55 mm",
+    "Max. load: 15 kg",
+    "Mount: 16 mm baby spigot"
+  ],
+  "cardellini-clamp": [
+    "Mount: 16 mm baby spigot"
+  ],
+  "extension-ladder-9-step": [
+    "Size: 9 steps"
   ]
 }
