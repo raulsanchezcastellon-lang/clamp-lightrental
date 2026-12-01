@@ -49,6 +49,7 @@ const LABELS_ES: Record<string, string> = {
 
 /** Traducción de las coletillas habituales de los valores (los datos técnicos no cambian). */
 const VALUE_PHRASES_ES: Array<[RegExp, string]> = [
+  [/other sizes available/gi, "otros tamaños disponibles"],
   [/Safety chain/gi, "Cadena de seguridad"],
   [/Soft case/gi, "Funda blanda"],
   [/Light control skirt/gi, "Faldón de control de luz"],

@@ -401,12 +401,6 @@
     "Compatible with: Modular frame 8x8'",
     "In the box: 1 fabric of your choice (ask us for the available fabrics)"
   ],
-  "black-fabric-3x3m": [
-    "Size: 3 × 3 m"
-  ],
-  "black-fabric-3x4m": [
-    "Size: 3 × 4 m"
-  ],
   "manfrotto-1004bac-master-stand": [
     "Height: 124 – 366 cm",
     "Max. load: 9 kg",
@@ -431,5 +425,8 @@
     "Length: 53 cm",
     "Max. load: 3 kg",
     "In the box: Magic Arm · Super Clamp"
+  ],
+  "black-fabric": [
+    "Size: 3 × 4 m · other sizes available"
   ]
 }
