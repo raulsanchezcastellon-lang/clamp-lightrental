@@ -93,7 +93,7 @@ export async function generateProductMetadata(slug: string, lang: Language): Pro
 
   const fullName = `${product.brand ? `${product.brand} ` : ""}${product.name}`;
   const isSale = product.listingType === "sale";
-  const ownCopy = getProductCopy(product.slug, lang);
+  const ownCopy = getProductCopy(product.slug ?? "", lang);
   const description = ownCopy
     ? ownCopy.meta
     : isSale
@@ -123,7 +123,7 @@ export default async function ProductPageView({ slug, lang }: { slug: string; la
 
   const isSale = product.listingType === "sale";
   const specRows = parseSpecs(product.specs, lang);
-  const ownCopy = getProductCopy(product.slug, lang);
+  const ownCopy = getProductCopy(product.slug ?? "", lang);
 
   const productUrl = `${SITE_URL}${localizePath(`/producto/${product.slug}`, lang)}`;
   const productItem = {
