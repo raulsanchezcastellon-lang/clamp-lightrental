@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
 import ProductPageView, { generateProductMetadata } from "@/components/ProductPageView";
 
-export const dynamic = "force-dynamic";
+// Se guarda en caché y se regenera cada 10 minutos (o al momento si se edita un producto en el admin).
+export const revalidate = 600;
+
+// Ninguna ficha se genera al compilar: cada una se crea en su primera visita y queda en caché.
+export async function generateStaticParams() {
+  return [];
+}
 
 type PageProps = {
   params: Promise<{ slug: string }>;

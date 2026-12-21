@@ -1,5 +1,5 @@
+/* Antes era src/app/layout.tsx. */
 import type { Metadata } from "next";
-import { headers } from "next/headers";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Barlow, Barlow_Condensed } from "next/font/google";
@@ -14,7 +14,7 @@ import {
   SITE_NAME,
   SITE_URL,
 } from "@/lib/seo";
-import "./globals.css";
+import "@/app/globals.css";
 
 const barlow = Barlow({
   variable: "--font-body",
@@ -28,7 +28,7 @@ const barlowCondensed = Barlow_Condensed({
   weight: ["700", "800"],
 });
 
-export const metadata: Metadata = {
+export const rootMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: "CLAMP Light Rental | Alquiler de Iluminación en Alicante",
@@ -151,13 +151,18 @@ const localBusinessJsonLd = {
   ],
 };
 
-export default async function RootLayout({
+/**
+ * Documento raíz compartido por los dos layouts raíz: (es) para las rutas en
+ * español y (en) para /en. Así el <html lang> sale correcto sin leer cabeceras
+ * de la petición, y las páginas pueden guardarse en caché (ISR).
+ */
+export default function RootDocument({
+  lang,
   children,
 }: Readonly<{
+  lang: "es" | "en";
   children: React.ReactNode;
 }>) {
-  const requestHeaders = await headers();
-  const lang = requestHeaders.get("x-clamp-lang") === "en" ? "en" : "es";
 
   return (
     <html

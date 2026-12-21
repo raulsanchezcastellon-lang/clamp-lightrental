@@ -5,16 +5,18 @@ import ContactCta from "@/components/ContactCta";
 import { createPageMetadata } from "@/lib/seo";
 import { getPublicProducts } from "@/lib/products";
 
-export const dynamic = "force-dynamic";
+// Se guarda en caché y se regenera cada 10 minutos (o al momento si se edita un producto en el admin).
+export const revalidate = 600;
 
 export const metadata = createPageMetadata({
-  title: "Tienda",
+  title: "Store",
   description:
-    "Compra equipo de iluminación y accesorios de producción seleccionados en la tienda de CLAMP Light Rental.",
+    "Buy production consumables and lighting accessories from CLAMP Light Rental in Alicante, Spain.",
   path: "/store",
+  lang: "en",
 });
 
-export default async function StorePage() {
+export default async function StoreEn() {
   const products = await getPublicProducts({ listingType: "sale" }).catch(() => []);
 
   return (

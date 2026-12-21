@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import { getAdminFromToken, normalizeSpecs, requireAdmin } from "@/lib/auth";
 import { buildProductSlugBase, generateUniqueProductSlug } from "@/lib/products";
+import { revalidatePublicPages } from "@/lib/revalidate";
 
 export async function GET(
   request: Request,
@@ -95,6 +96,7 @@ export async function PUT(
       data,
     });
 
+    revalidatePublicPages();
     return NextResponse.json(updatedProduct);
   } catch (error) {
     return NextResponse.json(
@@ -140,6 +142,7 @@ export async function PATCH(
       data,
     });
 
+    revalidatePublicPages();
     return NextResponse.json(updatedProduct);
   } catch (error) {
     return NextResponse.json(
@@ -164,6 +167,7 @@ export async function DELETE(
       },
     });
 
+    revalidatePublicPages();
     return NextResponse.json({ success: true });
   } catch (error) {
     return NextResponse.json(

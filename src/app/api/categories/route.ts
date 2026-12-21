@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import { requireAdmin } from "@/lib/auth";
+import { revalidatePublicPages } from "@/lib/revalidate";
 
 export async function GET() {
   try {
@@ -40,6 +41,7 @@ export async function POST(request: NextRequest) {
       },
     });
 
+    revalidatePublicPages();
     return NextResponse.json(category, { status: 201 });
   } catch (error) {
     console.error("Create category error:", error);

@@ -43,6 +43,9 @@ function entriesFor(
   ];
 }
 
+// Se regenera cada hora para incluir productos nuevos sin esperar a un despliegue.
+export const revalidate = 3600;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const lastModified = new Date();
 
