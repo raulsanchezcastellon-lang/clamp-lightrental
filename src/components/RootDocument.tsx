@@ -46,6 +46,10 @@ export const rootMetadata: Metadata = {
     "alquiler iluminación cine Alicante",
     "alquiler focos rodaje Costa Blanca",
     "alquiler iluminación Benidorm",
+    "rodar en Benidorm",
+    "alquiler iluminación Altea",
+    "alquiler iluminación Calpe",
+    "film lighting rental Benidorm",
     "alquiler iluminación Murcia",
     "alquiler material cine Dénia",
     "alquiler focos Jávea",
@@ -118,6 +122,7 @@ const localBusinessJsonLd = {
   areaServed: [
     "Alicante",
     "Benidorm",
+    "Altea",
     "Calpe",
     "Dénia",
     "Jávea",

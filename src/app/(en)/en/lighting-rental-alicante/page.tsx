@@ -1,5 +1,6 @@
 import LandingView, { type LandingContent } from "@/components/LandingView";
 import { createPageMetadata } from "@/lib/seo";
+import { locationLinks } from "@/lib/locationPages";
 
 export const metadata = createPageMetadata({
   title: "Lighting Rental in Alicante for International Productions",
@@ -58,6 +59,7 @@ const CONTENT: LandingContent = {
     title: "Delivered to set, collected after wrap",
     text: "From our base in San Juan de Alicante we deliver across the province, including Alicante city, Benidorm, Calpe, Altea, Dénia and Jávea, and regularly work in Murcia and the Valencia region. Tell us where you are shooting and we will plan drop-off and pick-up around your schedule.",
     image: { src: "/warehouse2.png", alt: "CLAMP lighting rental warehouse in Alicante, Spain" },
+    links: locationLinks("en"),
   },
   faq: {
     title: "FAQ for international productions",
