@@ -3,6 +3,7 @@ import type { Prisma } from "@prisma/client";
 import prisma from "@/lib/prisma";
 import { getAdminFromToken, normalizeSpecs } from "@/lib/auth";
 import { buildProductSlugBase, generateUniqueProductSlug } from "@/lib/products";
+import { revalidatePublicPages } from "@/lib/revalidate";
 
 function priorityRank(priority: number | null) {
   if (priority === 1) return 0;
@@ -141,6 +142,7 @@ export async function POST(request: NextRequest) {
       },
     });
 
+    revalidatePublicPages();
     return NextResponse.json(product, { status: 201 });
   } catch (error) {
     console.error("Create product error:", error);

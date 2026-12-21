@@ -8,17 +8,17 @@ import HomeFeatureSections from "@/components/HomeFeatureSections";
 import { createPageMetadata } from "@/lib/seo";
 import { getPublicProducts } from "@/lib/products";
 
-export const dynamic = "force-dynamic";
+// Se guarda en caché y se regenera cada 10 minutos (o al momento si se edita un producto en el admin).
+export const revalidate = 600;
 
 export const metadata = createPageMetadata({
-  title: "Film Lighting Rental in Alicante, Spain",
+  title: "Alquiler de Iluminación para Rodajes en Alicante",
   description:
-    "Film lighting rental in Alicante for international productions on the Costa Blanca. Delivered to set, collected after wrap, English-speaking crew on request.",
+    "CLAMP Light Rental alquila equipos de iluminación, grip y alimentación profesionales para fotografía, vídeo, publicidad y equipos de producción en Alicante.",
   path: "/",
-  lang: "en",
 });
 
-export default async function HomeEn() {
+export default async function Home() {
   const featuredProducts = await getPublicProducts({
     listingType: "rental",
     featured: true,

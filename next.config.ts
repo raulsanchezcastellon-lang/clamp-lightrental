@@ -17,6 +17,10 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  experimental: {
+    // Página 404 común para los dos layouts raíz ((es) y (en)).
+    globalNotFound: true,
+  },
   turbopack: {
     root: process.cwd(),
   },

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import { requireAdmin } from "@/lib/auth";
+import { revalidatePublicPages } from "@/lib/revalidate";
 
 export async function PUT(
   request: NextRequest,
@@ -46,6 +47,7 @@ export async function PUT(
       productsUpdated = result.count;
     }
 
+    revalidatePublicPages();
     return NextResponse.json({ ...updated, productsUpdated });
   } catch (error) {
     console.error("Update category error:", error);
@@ -63,6 +65,7 @@ export async function DELETE(
 
     const { id } = await context.params;
     await prisma.category.delete({ where: { id } });
+    revalidatePublicPages();
     return NextResponse.json({ success: true });
   } catch (error) {
     console.error("Delete category error:", error);
