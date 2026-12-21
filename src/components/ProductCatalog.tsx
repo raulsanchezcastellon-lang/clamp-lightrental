@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import ProductImage from "@/components/ProductImage";
 import { useEffect, useMemo, useState } from "react";
 import { useCart } from "@/components/CartProvider";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -200,11 +201,11 @@ export default function ProductCatalog({
                   >
                     {product.image ? (
                       <div className="flex aspect-square w-full max-w-[150px] items-center justify-center sm:max-w-[200px] xl:max-w-[240px]">
-                        <img
+                        <ProductImage
                           src={product.image}
                           alt={getProductAltText(product)}
-                          className="h-full w-full object-contain transition duration-300 group-hover:scale-[1.025]"
-                          loading="lazy"
+                          sizes="(min-width: 1280px) 240px, (min-width: 640px) 200px, 150px"
+                          imageClassName="transition duration-300 group-hover:scale-[1.025]"
                         />
                       </div>
                     ) : (

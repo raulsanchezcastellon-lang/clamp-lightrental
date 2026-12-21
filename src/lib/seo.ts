@@ -21,6 +21,29 @@ type PageMetadataOptions = {
   locale?: "en_US" | "en_GB" | "es_ES";
 };
 
+/** Google corta los títulos a partir de unos 60 caracteres. */
+const MAX_TITLE_LENGTH = 60;
+
+/**
+ * Título final con la marca: "Título | CLAMP Light Rental" si cabe en 60
+ * caracteres, si no "Título | CLAMP", y si tampoco cabe, el título solo.
+ * Se devuelve como `absolute` para que la plantilla del layout no añada otra marca.
+ */
+export function brandedTitle(title: string): string {
+  for (const suffix of [` | ${SITE_NAME}`, " | CLAMP"]) {
+    if (title.length + suffix.length <= MAX_TITLE_LENGTH) return `${title}${suffix}`;
+  }
+  return title;
+}
+
+/** Recorta una descripción a ~155 caracteres sin partir palabras (Google corta a partir de ~160). */
+export function trimDescription(text: string, max = 155): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,.;:—-]+$/, "")}…`;
+}
+
 export function createPageMetadata({
   title,
   description,
@@ -33,8 +56,10 @@ export function createPageMetadata({
   const translated = hasEnglishVersion(path);
   const ogLocale = lang === "en" ? "en_GB" : "es_ES";
 
+  const fullTitle = brandedTitle(title);
+
   return {
-    title,
+    title: { absolute: fullTitle },
     description,
     alternates: {
       canonical: url,
@@ -66,7 +91,7 @@ export function createPageMetadata({
       ...(translated ? { alternateLocale: lang === "en" ? ["es_ES"] : ["en_GB"] } : {}),
       url,
       siteName: SITE_NAME,
-      title,
+      title: fullTitle,
       description,
       images: [
         {
@@ -79,7 +104,7 @@ export function createPageMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: fullTitle,
       description,
       images: [image],
     },

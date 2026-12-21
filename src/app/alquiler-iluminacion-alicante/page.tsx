@@ -4,7 +4,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Alquiler de Iluminación en Alicante",
   description:
-    "Alquiler de equipos de iluminación LED y material de grip en Alicante, Murcia y Valencia. Material para rodajes de cine, publicidad y fotografía, con entrega en set y técnicos.",
+    "Alquiler de iluminación LED y grip en Alicante, Murcia y Valencia para rodajes de cine, publicidad y fotografía, con entrega en set y técnicos.",
   path: "/alquiler-iluminacion-alicante",
 });
 

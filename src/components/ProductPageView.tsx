@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ProductImage from "@/components/ProductImage";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ContactCta from "@/components/ContactCta";
 import ProductDetailActions from "@/components/ProductDetailActions";
-import { createPageMetadata, SITE_URL } from "@/lib/seo";
+import { createPageMetadata, SITE_URL, trimDescription } from "@/lib/seo";
 import { getPublicProductBySlug } from "@/lib/products";
 import { categoryLabel, localizePath, type Language } from "@/lib/i18n";
 import { parseSpecs } from "@/lib/specs";
@@ -15,9 +16,11 @@ const COPY = {
   es: {
     notFoundTitle: "Producto no encontrado",
     notFoundDescription: "Este producto ya no está disponible en nuestro catálogo.",
-    title: (name: string) => `Alquiler de ${name} en Alicante`,
+    // Si con un nombre largo no cabe en ~60 caracteres, se quita "en Alicante".
+    title: (name: string) =>
+      name.length > 36 ? `Alquiler de ${name}` : `Alquiler de ${name} en Alicante`,
     description: (name: string) =>
-      `Alquila ${name} en Alicante. Material profesional de iluminación con entrega en set, recogida y soporte técnico en Alicante, Murcia y Valencia.`,
+      `Alquila ${name} en Alicante. Entrega en set, recogida y soporte técnico en Alicante, Murcia y Valencia.`,
     descriptionSuffix: " Alquiler en Alicante, Murcia y Valencia, con entrega y soporte técnico.",
     jsonLdFallback: (name: string) => `Alquiler de ${name} en Alicante, Murcia y Valencia.`,
     catalog: "Catálogo",
@@ -40,11 +43,15 @@ const COPY = {
   en: {
     notFoundTitle: "Product not found",
     notFoundDescription: "This item is no longer available in our catalog.",
-    // Con nombres largos se quita ", Spain" para que Google no corte el título (~70 caracteres con la marca).
+    // Con nombres largos se quita ", Spain" (y después "in Alicante") para que Google no corte el título.
     title: (name: string) =>
-      name.length > 24 ? `${name} Rental in Alicante` : `${name} Rental in Alicante, Spain`,
+      name.length > 41
+        ? `${name} Rental`
+        : name.length > 24
+          ? `${name} Rental in Alicante`
+          : `${name} Rental in Alicante, Spain`,
     description: (name: string) =>
-      `Rent the ${name} in Alicante, Spain. Delivered to your set, collected after wrap, with English-speaking lighting crew available for international productions on the Costa Blanca.`,
+      `Rent the ${name} in Alicante, Spain. Delivered to set, collected after wrap, with English-speaking crew available.`,
     descriptionSuffix:
       " Rental in Alicante, Spain — delivered to set and collected after wrap, with English-speaking crew available.",
     jsonLdFallback: (name: string) => `${name} rental in Alicante, Spain, delivered to set.`,
@@ -85,10 +92,10 @@ export async function generateProductMetadata(slug: string, lang: Language): Pro
   const isSale = product.listingType === "sale";
   const description = isSale
     ? product.description
-      ? `${product.description}`.slice(0, 300)
+      ? trimDescription(product.description)
       : c.saleDescription(fullName)
     : product.description
-      ? `${product.description}${c.descriptionSuffix}`.slice(0, 300)
+      ? trimDescription(`${product.description}${c.descriptionSuffix}`)
       : c.description(fullName);
 
   return createPageMetadata({
@@ -198,12 +205,13 @@ export default async function ProductPageView({ slug, lang }: { slug: string; la
           <div className="grid gap-10 lg:grid-cols-[5fr_6fr] lg:items-start lg:gap-14">
             <div className="mx-auto flex aspect-[4/3] w-full max-w-md items-center justify-center border border-black/10 bg-white p-4 sm:aspect-square sm:p-8 lg:sticky lg:top-28 lg:max-w-none">
               {product.image ? (
-                <img
+                <ProductImage
                   src={product.image}
                   alt={[product.brand, product.name, product.category]
                     .filter(Boolean)
                     .join(" - ")}
-                  className="h-full w-full object-contain"
+                  sizes="(min-width: 1024px) 45vw, (min-width: 640px) 448px, 100vw"
+                  preload
                 />
               ) : (
                 <div className="flex h-full w-full items-center justify-center text-sm font-medium uppercase tracking-[0.08em] text-black/35">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ProductImage from "@/components/ProductImage";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ContactCta from "@/components/ContactCta";
@@ -346,7 +347,7 @@ export default async function Fx5LandingView({ lang }: { lang: Language }) {
             <div>
               {product?.image && (
                 <div className="flex aspect-[4/3] items-center justify-center bg-white p-8 sm:p-12">
-                  <img src={product.image} alt={c.imageAlt} className="h-full w-full object-contain" />
+                  <ProductImage src={product.image} alt={c.imageAlt} sizes="(min-width: 1024px) 50vw, 100vw" />
                 </div>
               )}
               <p className="flex items-baseline justify-between gap-4 border-b border-white/20 py-4 text-sm uppercase tracking-[0.14em] text-white/50">
