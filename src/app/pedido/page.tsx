@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import ProductImage from "@/components/ProductImage";
 import { FormEvent, useMemo, useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -161,12 +162,13 @@ export default function PedidoPage() {
                     >
                       <div className="flex h-12 w-12 items-center justify-center bg-[#f7f7f4] sm:aspect-square sm:h-auto sm:w-auto">
                         {item.image ? (
-                          <img
-                            src={item.image}
-                            alt={[item.brand, item.name, item.category].filter(Boolean).join(" - ")}
-                            className="h-full w-full object-contain p-2"
-                            loading="lazy"
-                          />
+                          <span className="block h-full w-full p-2">
+                            <ProductImage
+                              src={item.image}
+                              alt={[item.brand, item.name, item.category].filter(Boolean).join(" - ")}
+                              sizes="96px"
+                            />
+                          </span>
                         ) : (
                           <span className="text-xs font-medium uppercase text-black/30">
                             {t("cart.noImage")}

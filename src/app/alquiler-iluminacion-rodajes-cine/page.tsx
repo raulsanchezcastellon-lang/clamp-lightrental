@@ -4,7 +4,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Alquiler de Iluminación para Rodajes y Cine en Alicante",
   description:
-    "Alquiler de paneles LED, fresnels y grip para rodajes, cortometrajes, publicidad y producciones de cine y TV en Alicante, Murcia y Valencia. Equipo profesional con entrega y soporte técnico.",
+    "Alquiler de paneles LED, fresnels y grip para rodajes de cine, TV, publicidad y cortometrajes en Alicante, Murcia y Valencia, con entrega y soporte técnico.",
   path: "/alquiler-iluminacion-rodajes-cine",
 });
 

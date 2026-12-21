@@ -2,9 +2,9 @@ import LandingView, { type LandingContent } from "@/components/LandingView";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Film Lighting Rental in Alicante, Spain",
+  title: "Film & TV Lighting Rental in Alicante",
   description:
-    "Film and TV lighting rental in Alicante, Spain: Aputure Storm, LS 600 and 1200, Astera and Nanlite tubes, fresnels, grip and power. Delivered to set with English-speaking crew available.",
+    "Film and TV lighting rental in Alicante, Spain: Aputure Storm, Astera and Nanlite tubes, fresnels, grip and power. Delivered to set, crew available.",
   path: "/alquiler-iluminacion-rodajes-cine",
   lang: "en",
 });

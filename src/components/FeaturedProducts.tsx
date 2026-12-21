@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import ProductImage from "@/components/ProductImage";
 import { useEffect, useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { categoryLabel } from "@/lib/i18n";
@@ -56,11 +57,10 @@ export default function FeaturedProducts({
                   className="flex aspect-square items-center justify-center"
                 >
                   {product.image ? (
-                    <img
+                    <ProductImage
                       src={product.image}
                       alt={getProductAltText(product)}
-                      className="h-full w-full object-contain"
-                      loading="lazy"
+                      sizes="(min-width: 1024px) 340px, 50vw"
                     />
                   ) : (
                     <div className="flex h-full w-full items-center justify-center border border-black/10 text-xs font-medium uppercase tracking-[0.08em] text-black/30">

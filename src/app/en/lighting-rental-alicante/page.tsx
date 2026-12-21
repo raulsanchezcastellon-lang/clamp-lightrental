@@ -4,7 +4,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Lighting Rental in Alicante for International Productions",
   description:
-    "Shooting in Alicante or on the Costa Blanca? Rent film lighting, grip and power locally: delivered to your set, collected after wrap, with English-speaking gaffers, electricians and photo assistants on request.",
+    "Shooting in Alicante or on the Costa Blanca? Rent lighting, grip and power locally, delivered to set, with English-speaking gaffers and electricians on request.",
   path: "/alquiler-iluminacion-alicante",
   lang: "en",
 });

@@ -4,7 +4,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Contact",
   description:
-    "Get a lighting rental quote in Alicante, Spain. Send your shoot dates, location and gear list and we reply in English with availability, delivery and crew options.",
+    "Get a lighting rental quote in Alicante, Spain. Send your shoot dates, location and gear list and we reply in English with availability and delivery options.",
   path: "/contacto",
   lang: "en",
 });

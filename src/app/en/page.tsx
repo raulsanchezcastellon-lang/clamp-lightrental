@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 export const metadata = createPageMetadata({
   title: "Film Lighting Rental in Alicante, Spain",
   description:
-    "Film and photo lighting rental in Alicante for international productions shooting on the Costa Blanca. Gear delivered to set and collected after wrap, English-speaking crew on request.",
+    "Film lighting rental in Alicante for international productions on the Costa Blanca. Delivered to set, collected after wrap, English-speaking crew on request.",
   path: "/",
   lang: "en",
 });
