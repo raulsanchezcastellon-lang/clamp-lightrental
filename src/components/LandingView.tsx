@@ -23,7 +23,13 @@ export type LandingContent = {
     brands?: string[];
     cta: string;
   };
-  coverage: { title: string; text: string; image?: { src: string; alt: string } };
+  coverage: {
+    title: string;
+    text: string;
+    image?: { src: string; alt: string };
+    /** Enlaces internos a páginas de ubicación (rutas españolas de referencia). */
+    links?: Array<{ label: string; href: string }>;
+  };
   faq: { title: string; items: Array<{ q: string; a: string }> };
   footerNote?: { text: string; linkText: string; href: string };
 };
@@ -201,6 +207,23 @@ export default function LandingView({ content, lang }: { content: LandingContent
               <p className="mt-6 max-w-xl text-lg font-medium leading-relaxed text-black/60">
                 {coverage.text}
               </p>
+              {coverage.links && coverage.links.length > 0 && (
+                <ul className="mt-8 max-w-xl border-t border-black/15">
+                  {coverage.links.map((link) => (
+                    <li key={link.href} className="border-b border-black/15">
+                      <Link
+                        href={href(link.href)}
+                        className="group flex items-center justify-between gap-6 py-4 text-sm font-semibold uppercase tracking-[0.14em] text-black transition hover:text-black/60"
+                      >
+                        {link.label}
+                        <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">
+                          →
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
             {coverage.image && (
               <div className="relative min-h-[280px] overflow-hidden bg-black lg:min-h-[420px]">
