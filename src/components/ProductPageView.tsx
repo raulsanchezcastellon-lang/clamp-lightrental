@@ -10,6 +10,7 @@ import { createPageMetadata, SITE_URL, trimDescription } from "@/lib/seo";
 import { getPublicProductBySlug } from "@/lib/products";
 import { categoryLabel, localizePath, type Language } from "@/lib/i18n";
 import { parseSpecs } from "@/lib/specs";
+import { getProductCopy } from "@/lib/productCopy";
 import { FX5_LANDING_PATH, FX5_PRODUCT_SLUG } from "@/components/Fx5LandingView";
 
 const COPY = {
@@ -33,6 +34,7 @@ const COPY = {
     exTax: "ex. IVA",
     priceOnRequest: "Precio bajo consulta",
     specs: "Especificaciones",
+    onSet: "En rodaje",
     serviceTitle: "Alquiler con soporte técnico incluido",
     serviceText:
       "Entregamos y recogemos el material en Alicante, Murcia y la Comunidad Valenciana, y si lo necesitas te conectamos con gaffers, eléctricos o asistentes de foto que conocen el equipo. Consulta más detalles sobre",
@@ -65,6 +67,7 @@ const COPY = {
     exTax: "ex. VAT",
     priceOnRequest: "Price on request",
     specs: "Specifications",
+    onSet: "On set",
     serviceTitle: "Delivered to set, with crew if you need it",
     serviceText:
       "We deliver the gear to your location and collect it after wrap anywhere on the Costa Blanca, Murcia and Valencia. If your crew is travelling light, we can add English-speaking gaffers, electricians or photo assistants who know the kit. Read more about",
@@ -90,7 +93,10 @@ export async function generateProductMetadata(slug: string, lang: Language): Pro
 
   const fullName = `${product.brand ? `${product.brand} ` : ""}${product.name}`;
   const isSale = product.listingType === "sale";
-  const description = isSale
+  const ownCopy = getProductCopy(product.slug, lang);
+  const description = ownCopy
+    ? ownCopy.meta
+    : isSale
     ? product.description
       ? trimDescription(product.description)
       : c.saleDescription(fullName)
@@ -117,6 +123,7 @@ export default async function ProductPageView({ slug, lang }: { slug: string; la
 
   const isSale = product.listingType === "sale";
   const specRows = parseSpecs(product.specs, lang);
+  const ownCopy = getProductCopy(product.slug, lang);
 
   const productUrl = `${SITE_URL}${localizePath(`/producto/${product.slug}`, lang)}`;
   const productItem = {
@@ -124,7 +131,7 @@ export default async function ProductPageView({ slug, lang }: { slug: string; la
     name: product.name,
     brand: product.brand ? { "@type": "Brand", name: product.brand } : undefined,
     category: product.category,
-    description: product.description || c.jsonLdFallback(product.name),
+    description: ownCopy?.meta || product.description || c.jsonLdFallback(product.name),
     image: product.image ? `${SITE_URL}${product.image}` : undefined,
   };
 
@@ -280,6 +287,20 @@ export default async function ProductPageView({ slug, lang }: { slug: string; la
                       )
                     )}
                   </dl>
+                </div>
+              )}
+
+              {/* Texto propio de los focos principales (src/lib/productCopy.ts) */}
+              {ownCopy && (
+                <div className="mt-10 border-t border-black/10 pt-6">
+                  <h2 className="text-xs font-black uppercase tracking-[0.18em] text-black/50">
+                    {c.onSet}
+                  </h2>
+                  {ownCopy.body.map((paragraph) => (
+                    <p key={paragraph} className="mt-3 max-w-xl text-sm font-medium leading-relaxed text-black/70">
+                      {paragraph}
+                    </p>
+                  ))}
                 </div>
               )}
             </div>
