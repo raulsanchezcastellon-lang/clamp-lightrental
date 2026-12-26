@@ -10,6 +10,7 @@ export default function AvisoLegal() {
           <li><strong>Razón social:</strong> CLAMP RENTAL SLU</li>
           <li><strong>CIF:</strong> B24820193</li>
           <li><strong>Domicilio social:</strong> Avenida Maisonnave 41, 3ºB, 03003 Alicante (Alicante)</li>
+          <li><strong>Datos registrales:</strong> Inscrita en el Registro Mercantil de Alicante, hoja A-202634, inscripción 1ª, de 8 de enero de 2026 (folio electrónico)</li>
           <li><strong>Correo electrónico:</strong> raul@clamp-lightrental.com</li>
           <li><strong>Teléfono:</strong> +34 681 878 782</li>
           <li><strong>Sitio web:</strong> www.clamp-lightrental.com</li>
