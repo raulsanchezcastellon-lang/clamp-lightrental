@@ -6,7 +6,7 @@ export default function PoliticaPrivacidad() {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-3">1. Responsable del tratamiento</h2>
         <ul className="space-y-1 list-none">
-          <li><strong>Razón social:</strong> CLAMP RENTAL SLU</li>
+          <li><strong>Razón social:</strong> CLAMP RENTAL SL</li>
           <li><strong>CIF:</strong> B24820193</li>
           <li><strong>Domicilio:</strong> Avenida Maisonnave 41, 3ºB, 03003 Alicante (Alicante)</li>
           <li><strong>Correo electrónico:</strong> raul@clamp-lightrental.com</li>
@@ -54,7 +54,7 @@ export default function PoliticaPrivacidad() {
 
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-3">7. Seguridad</h2>
-        <p>CLAMP RENTAL SLU ha adoptado las medidas técnicas y organizativas necesarias para garantizar la seguridad de los datos personales y evitar su alteración, pérdida, tratamiento o acceso no autorizado.</p>
+        <p>CLAMP RENTAL SL ha adoptado las medidas técnicas y organizativas necesarias para garantizar la seguridad de los datos personales y evitar su alteración, pérdida, tratamiento o acceso no autorizado.</p>
       </section>
 
       <p className="text-gray-500 mt-10">Última actualización: mayo de 2025</p>

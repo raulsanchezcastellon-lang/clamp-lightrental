@@ -67,7 +67,7 @@ export default function PoliticaCookies() {
 
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-3">5. Actualizaciones</h2>
-        <p>CLAMP RENTAL SLU puede modificar esta Política de Cookies en función de nuevas exigencias legislativas o cambios en los servicios ofrecidos. Se recomienda revisar esta página periódicamente.</p>
+        <p>CLAMP RENTAL SL puede modificar esta Política de Cookies en función de nuevas exigencias legislativas o cambios en los servicios ofrecidos. Se recomienda revisar esta página periódicamente.</p>
       </section>
 
       <section className="mb-8">
