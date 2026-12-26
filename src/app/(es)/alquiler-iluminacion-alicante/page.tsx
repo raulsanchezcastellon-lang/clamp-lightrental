@@ -1,5 +1,6 @@
 import LandingView, { type LandingContent } from "@/components/LandingView";
 import { createPageMetadata } from "@/lib/seo";
+import { locationLinks } from "@/lib/locationPages";
 
 export const metadata = createPageMetadata({
   title: "Alquiler de Iluminación en Alicante",
@@ -74,8 +75,9 @@ const CONTENT: LandingContent = {
   },
   coverage: {
     title: "Servicio técnico y zona de cobertura",
-    text: "Damos servicio desde nuestra base en San Juan de Alicante a toda la provincia — incluyendo Benidorm, Calpe, Dénia y Jávea — y trabajamos habitualmente en Murcia y el resto de la Comunidad Valenciana. Coordina con nosotros la entrega, la recogida o el apoyo de un técnico en plató.",
+    text: "Damos servicio desde nuestra base en San Juan de Alicante a toda la provincia, incluyendo Benidorm, Altea, Calpe, Dénia y Jávea, y trabajamos habitualmente en Murcia y el resto de la Comunidad Valenciana. Coordina con nosotros la entrega, la recogida o el apoyo de un técnico en plató.",
     image: { src: "/warehouse2.png", alt: "Almacén de equipos de iluminación CLAMP en Alicante" },
+    links: locationLinks("es"),
   },
   faq: { title: "Preguntas frecuentes", items: FAQS },
 };

@@ -18,6 +18,10 @@ const ROUTE_PAIRS: Array<[es: string, en: string]> = [
   ["/alquiler-iluminacion-alicante", "/en/lighting-rental-alicante"],
   ["/alquiler-iluminacion-rodajes-cine", "/en/film-lighting-rental"],
   ["/alquiler-sony-fx5", "/en/sony-fx5-rental"],
+  ["/alquiler-iluminacion-benidorm", "/en/lighting-rental-benidorm"],
+  ["/alquiler-iluminacion-altea", "/en/lighting-rental-altea"],
+  ["/alquiler-iluminacion-calpe", "/en/lighting-rental-calpe"],
+  ["/alquiler-iluminacion-javea", "/en/lighting-rental-javea"],
 ];
 
 /** Prefijos de rutas dinámicas: /producto/[slug] <-> /en/product/[slug]. */

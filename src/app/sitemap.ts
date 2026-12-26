@@ -10,6 +10,10 @@ type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]["changeFrequenc
 const publicRoutes: Array<{ path: string; changeFrequency: ChangeFrequency; priority: number }> = [
   { path: "/", changeFrequency: "weekly", priority: 1 },
   { path: "/alquiler-iluminacion-alicante", changeFrequency: "monthly", priority: 0.95 },
+  { path: "/alquiler-iluminacion-benidorm", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/alquiler-iluminacion-altea", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/alquiler-iluminacion-calpe", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/alquiler-iluminacion-javea", changeFrequency: "monthly", priority: 0.85 },
   { path: "/alquiler-iluminacion-rodajes-cine", changeFrequency: "monthly", priority: 0.9 },
   { path: "/alquiler-sony-fx5", changeFrequency: "monthly", priority: 0.9 },
   { path: "/catalogo", changeFrequency: "weekly", priority: 0.95 },

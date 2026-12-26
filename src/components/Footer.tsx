@@ -2,7 +2,10 @@
 
 import Image from "next/image";
 import { CONTACT_ADDRESS, CONTACT_HOURS } from "@/lib/contactInfo";
+import Link from "next/link";
 import { useLanguage } from "@/components/LanguageProvider";
+import { localizePath } from "@/lib/i18n";
+import { LOCATION_NAMES, LOCATION_ORDER, LOCATION_PATHS } from "@/lib/locationPages";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -12,7 +15,7 @@ export default function Footer() {
   return (
     <footer className="bg-[#FFED00] text-black">
       <div className="max-w-[1580px] mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-10">
           <div className="flex flex-col items-start gap-4">
             <div className="relative w-40 h-16">
               <Image
@@ -70,6 +73,26 @@ export default function Footer() {
                 </div>
               </div>
             </div>
+          </div>
+
+          <div>
+            <h4 className="text-lg font-semibold mb-4">
+              {language === "en" ? "Shooting locations" : "Zonas de rodaje"}
+            </h4>
+            <ul className="space-y-3 text-black/80 text-sm">
+              <li>
+                <Link href={localizePath("/alquiler-iluminacion-alicante", language)} className="hover:underline">
+                  {language === "en" ? "Alicante province" : "Provincia de Alicante"}
+                </Link>
+              </li>
+              {LOCATION_ORDER.map((slug) => (
+                <li key={slug}>
+                  <Link href={localizePath(LOCATION_PATHS[slug], language)} className="hover:underline">
+                    {LOCATION_NAMES[slug][language]}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div>
