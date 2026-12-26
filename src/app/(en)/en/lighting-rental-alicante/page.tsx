@@ -21,7 +21,7 @@ const CONTENT: LandingContent = {
   intro: {
     title: "Your local lighting department",
     paragraphs: [
-      "CLAMP is a lighting rental house based in Alicante with more than 10 years on set. Most of the productions we work with come from abroad: commercial, film, TV and photo crews who travel light and need reliable gear waiting for them on location.",
+      "CLAMP is a lighting rental house based in Alicante with more than 10 years on set. Most of the productions we work with come from abroad: commercial, short film and photo crews who travel light and need reliable gear waiting for them on location.",
       "Send us your shooting dates, locations and gear list in English. We confirm availability, plan delivery and collection around your call times and, if you need extra hands, add local gaffers, electricians and photo assistants who know our kit.",
     ],
   },
@@ -34,8 +34,8 @@ const CONTENT: LandingContent = {
         text: "Fast set-ups, accurate colour and spare units on hand for tight shooting schedules and agency deadlines.",
       },
       {
-        title: "Film & TV",
-        text: "High-output LED fixtures, fresnels and grip for long shooting days, from feature films to series and documentaries.",
+        title: "Short films",
+        text: "High-output LED fixtures, fresnels and grip for short films. On feature films we supply gaffers and electricians, not gear.",
         href: "/alquiler-iluminacion-rodajes-cine",
       },
       {
