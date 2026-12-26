@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useLanguage } from "@/components/LanguageProvider";
+import { localizePath } from "@/lib/i18n";
 
 /**
  * Información básica de protección de datos (primera capa RGPD) bajo los formularios.
@@ -14,7 +15,7 @@ export default function FormPrivacyNotice({
   purpose: "contact" | "order";
   tone?: "light" | "dark";
 }) {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const linkClass = tone === "dark" ? "underline hover:text-white" : "underline hover:text-black";
 
   return (
@@ -22,7 +23,7 @@ export default function FormPrivacyNotice({
       {t("privacy.controller")}{" "}
       {t(purpose === "contact" ? "privacy.purposeContact" : "privacy.purposeOrder")}{" "}
       {t("privacy.rights")}{" "}
-      <Link href="/privacidad" className={linkClass}>
+      <Link href={localizePath("/privacidad", language)} className={linkClass}>
         {t("privacy.link")}
       </Link>
       .

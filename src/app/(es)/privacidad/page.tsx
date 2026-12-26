@@ -57,7 +57,7 @@ export default function PoliticaPrivacidad() {
         <p>CLAMP RENTAL SL ha adoptado las medidas técnicas y organizativas necesarias para garantizar la seguridad de los datos personales y evitar su alteración, pérdida, tratamiento o acceso no autorizado.</p>
       </section>
 
-      <p className="text-gray-500 mt-10">Última actualización: mayo de 2025</p>
+      <p className="text-gray-500 mt-10">Última actualización: diciembre de 2026</p>
     </main>
   );
 }

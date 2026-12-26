@@ -297,7 +297,7 @@ const translations: Record<Language, Record<TranslationKey, string>> = {
     "privacy.purposeContact": "Purpose: to answer your enquiry.",
     "privacy.purposeOrder": "Purpose: to process your rental request.",
     "privacy.rights": "You can access, correct or delete your data by writing to raul@clamp-lightrental.com. More information in our",
-    "privacy.link": "privacy policy (Spanish)",
+    "privacy.link": "privacy policy",
     "product.add": "Add to request",
     "product.quote": "Request a quote",
     "product.decrease": "Decrease quantity",
