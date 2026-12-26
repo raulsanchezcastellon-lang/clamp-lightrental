@@ -316,7 +316,7 @@ const PAGES: Record<LocationSlug, Record<Language, LocalizedPage>> = {
           title: "Lo que hacemos en Calpe",
           paragraphs: [
             "En Calpe trabajamos en publicidad, y la mayoría de esos rodajes han sido en la Muralla Roja, el edificio de Ricardo Bofill en la Manzanera.",
-            "Es un edificio de viviendas. El permiso para rodar se negocia con la comunidad de propietarios a través de su administración, que tiene sus propias tarifas, y se rueda en las zonas comunes. Conviene cerrarlo antes de reservar el material.",
+            "El permiso para rodar en el edificio lo gestiona la producción. Nosotros llevamos el material y lo recogemos al terminar.",
           ],
         },
         useCases: {
@@ -346,10 +346,6 @@ const PAGES: Record<LocationSlug, Record<Language, LocalizedPage>> = {
           title: "Preguntas frecuentes",
           items: [
             {
-              q: "¿Cómo se consigue permiso para rodar en la Muralla Roja?",
-              a: "Se acuerda con la comunidad de propietarios a través de la empresa que la administra. Tienen tarifa propia y el rodaje se hace en las zonas comunes, no en las viviendas.",
-            },
-            {
               q: "¿Se puede rodar en el Peñón de Ifach?",
               a: "Es un parque natural, así que hace falta autorización del parque además de la del Ayuntamiento. Mejor un paquete ligero y a batería.",
             },
@@ -374,7 +370,7 @@ const PAGES: Record<LocationSlug, Record<Language, LocalizedPage>> = {
           title: "Our work in Calpe",
           paragraphs: [
             "In Calpe we work on commercials, and most of those shoots have been at La Muralla Roja, Ricardo Bofill's building in La Manzanera.",
-            "It is a residential building. Permission to film is negotiated with the residents' association through its property manager, which has its own rates, and filming happens in the common areas. Sort it out before you book the gear.",
+            "Permission to film in the building is arranged by the production. We bring the gear and collect it after wrap.",
           ],
         },
         useCases: {
@@ -403,10 +399,6 @@ const PAGES: Record<LocationSlug, Record<Language, LocalizedPage>> = {
         faq: {
           title: "FAQ",
           items: [
-            {
-              q: "How do we get permission to film at La Muralla Roja?",
-              a: "It is agreed with the residents' association through the company that manages the building. They have their own rates and filming happens in the common areas, not inside the flats.",
-            },
             {
               q: "Can we film on the Peñón de Ifach?",
               a: "It is a natural park, so you need the park's authorisation as well as the town council's. Plan a light, battery-powered package.",
