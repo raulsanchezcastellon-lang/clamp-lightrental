@@ -2,18 +2,18 @@ import LandingView, { type LandingContent } from "@/components/LandingView";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Film & TV Lighting Rental in Alicante",
+  title: "Film Lighting Rental in Alicante",
   description:
-    "Film and TV lighting rental in Alicante, Spain: Aputure Storm, Astera and Nanlite tubes, fresnels, grip and power. Delivered to set, crew available.",
+    "Film lighting rental in Alicante, Spain: Aputure Storm, Astera and Nanlite tubes, fresnels, grip and power. Delivered to set, crew available.",
   path: "/alquiler-iluminacion-rodajes-cine",
   lang: "en",
 });
 
 const CONTENT: LandingContent = {
   hero: {
-    kicker: "Feature films · Series · Commercials",
+    kicker: "Short films · Commercials · Photo",
     title: "Film lighting rental in Alicante",
-    text: "High-output LED fixtures, fresnels, tubes and grip for film, TV and commercial shoots on the Costa Blanca. Delivered to set and collected after wrap, with English-speaking crew available.",
+    text: "High-output LED fixtures, fresnels, tubes and grip for film and commercial shoots on the Costa Blanca. Delivered to set and collected after wrap, with English-speaking crew available.",
     catalogCta: "View catalog",
     quoteCta: "Request a quote",
   },
@@ -32,7 +32,7 @@ const CONTENT: LandingContent = {
         text: "Flexible, lightweight packages for small crews, with just the gear you need to keep location logistics simple.",
       },
       {
-        title: "Feature films & series",
+        title: "Long shooting days",
         text: "Higher-output fixtures and accessories for long shooting days, with spare units available when the production needs them.",
       },
       {

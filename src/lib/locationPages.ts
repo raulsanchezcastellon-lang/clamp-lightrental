@@ -7,7 +7,7 @@ import type { Language } from "@/lib/i18n";
  * (localizaciones, logística y preguntas frecuentes distintas), para que no
  * sean páginas duplicadas con el nombre cambiado.
  *
- * Público: rodajes de cine, series, publicidad y fotografía. Nunca eventos.
+ * Público: rodajes de cine, publicidad y fotografía. Nunca eventos.
  */
 
 export type LocationSlug = "benidorm" | "altea" | "calpe" | "javea";
@@ -69,8 +69,8 @@ const CTA_EN = { catalogCta: "View catalog", quoteCta: "Request a quote" };
 /*
  * Lo que cuenta cada página sale de lo que Raúl ha hecho en cada zona
  * (dic. 2026). No añadir clientes, proyectos ni detalles que él no haya dado.
- * CLAMP alquila material para publicidad, foto, videoclips y cortometrajes;
- * en largometrajes y series solo pone técnicos.
+ * No presumir de alquilar material para largometrajes, pero tampoco decir en
+ * la web que no se hace (decisión de Raúl, dic. 2026).
  */
 const PAGES: Record<LocationSlug, Record<Language, LocalizedPage>> = {
   // ───────────────────────────── BENIDORM ─────────────────────────────
@@ -91,8 +91,8 @@ const PAGES: Record<LocationSlug, Record<Language, LocalizedPage>> = {
         intro: {
           title: "Lo que hacemos en Benidorm",
           paragraphs: [
-            "Es donde más trabajamos. Llevamos material a producciones de publicidad y cortometrajes, y trabajamos allí con nuestros técnicos, tanto en anuncios como en largometrajes.",
-            "En los largometrajes ponemos el equipo humano, no el material: gaffers y eléctricos que se suman al equipo de la producción.",
+            "Es donde más trabajamos. Llevamos material a producciones de publicidad y cortometrajes, y trabajamos allí con nuestros gaffers y eléctricos, tanto en anuncios como en películas.",
+            "Al estar a media hora, podemos entregar el mismo día y reponer una unidad si algo falla durante el rodaje.",
           ],
         },
         useCases: {
@@ -114,17 +114,13 @@ const PAGES: Record<LocationSlug, Record<Language, LocalizedPage>> = {
         },
         coverage: {
           title: "Entrega y recogida",
-          text: "Desde el almacén llegamos en unos 30 minutos por la AP-7. Entregamos en el set, el hotel o la oficina de producción, y si algo falla durante el rodaje podemos reponerlo el mismo día.",
+          text: "Desde el almacén llegamos en unos 30 minutos por la AP-7. Entregamos en el set, el hotel o la oficina de producción y recogemos al terminar, también en rodajes de noche.",
           image: { src: "/warehouse2.png", alt: "Almacén de CLAMP en Alicante, a media hora de Benidorm" },
           links: otherLocations("benidorm", "es"),
         },
         faq: {
           title: "Preguntas frecuentes",
           items: [
-            {
-              q: "¿Alquiláis material para largometrajes o series?",
-              a: "No. En largometrajes y series trabajamos como equipo técnico, con gaffers y eléctricos. El material lo alquilamos para publicidad, fotografía, videoclips y cortometrajes.",
-            },
             {
               q: "¿Quién da los permisos de rodaje en Benidorm?",
               a: "La Benidorm Film Office, del Ayuntamiento, tramita los rodajes en la vía pública. Los cortes de tráfico y los avisos a vecinos se piden con al menos cinco días de antelación.",
@@ -149,8 +145,8 @@ const PAGES: Record<LocationSlug, Record<Language, LocalizedPage>> = {
         intro: {
           title: "Our work in Benidorm",
           paragraphs: [
-            "It is where we work most. We deliver gear to commercials and short films, and we work there with our own crew on both commercials and feature films.",
-            "On feature films we supply people, not gear: gaffers and electricians who join the production's crew. Everything can be handled in English.",
+            "It is where we work most. We deliver gear to commercials and short films, and our gaffers and electricians work there on both commercials and films.",
+            "Being half an hour away, we can deliver on the same day and replace a unit if something fails during the shoot. Everything can be handled in English.",
           ],
         },
         useCases: {
@@ -172,17 +168,13 @@ const PAGES: Record<LocationSlug, Record<Language, LocalizedPage>> = {
         },
         coverage: {
           title: "Delivery and pick-up",
-          text: "From our warehouse it is about 30 minutes on the AP-7. We deliver to your set, hotel or production office, and if something fails during the shoot we can replace it the same day.",
+          text: "From our warehouse it is about 30 minutes on the AP-7. We deliver to your set, hotel or production office and collect after wrap, night shoots included.",
           image: { src: "/warehouse2.png", alt: "CLAMP lighting rental warehouse in Alicante, 30 minutes from Benidorm" },
           links: otherLocations("benidorm", "en"),
         },
         faq: {
           title: "FAQ",
           items: [
-            {
-              q: "Do you rent gear for feature films or series?",
-              a: "No. On features and series we work as crew, with gaffers and electricians. We rent gear for commercials, photo shoots, music videos and short films.",
-            },
             {
               q: "Who issues filming permits in Benidorm?",
               a: "The Benidorm Film Office, part of the city council, handles filming in public spaces. Road closures and notices to residents need at least five days' notice.",
