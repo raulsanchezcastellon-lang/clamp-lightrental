@@ -10,7 +10,6 @@ import { LOCATION_NAMES, LOCATION_ORDER, LOCATION_PATHS } from "@/lib/locationPa
 export default function Footer() {
   const currentYear = new Date().getFullYear();
   const { t, language } = useLanguage();
-  const legalSuffix = language === "en" ? " (ES)" : "";
 
   return (
     <footer className="bg-[#FFED00] text-black">
@@ -104,14 +103,14 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a href="/privacidad" hrefLang="es" className="hover:underline">
-                  {t("footer.privacy")}{legalSuffix}
-                </a>
+                <Link href={localizePath("/privacidad", language)} className="hover:underline">
+                  {t("footer.privacy")}
+                </Link>
               </li>
               <li>
-                <a href="/cookies" hrefLang="es" className="hover:underline">
-                  {t("footer.cookies")}{legalSuffix}
-                </a>
+                <Link href={localizePath("/cookies", language)} className="hover:underline">
+                  {t("footer.cookies")}
+                </Link>
               </li>
             </ul>
           </div>

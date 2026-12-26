@@ -23,13 +23,15 @@ const ROUTE_PAIRS: Array<[es: string, en: string]> = [
   ["/alquiler-iluminacion-calpe", "/en/lighting-rental-calpe"],
   ["/alquiler-iluminacion-javea", "/en/lighting-rental-javea"],
   ["/aviso-legal", "/en/legal-notice"],
+  ["/privacidad", "/en/privacy-policy"],
+  ["/cookies", "/en/cookie-policy"],
 ];
 
 /** Prefijos de rutas dinámicas: /producto/[slug] <-> /en/product/[slug]. */
 const PREFIX_PAIRS: Array<[es: string, en: string]> = [["/producto/", "/en/product/"]];
 
-/** Páginas que solo existen en español (privacidad y cookies). */
-const SPANISH_ONLY = ["/privacidad", "/cookies"];
+/** Páginas que solo existen en español (ahora ninguna). */
+const SPANISH_ONLY: string[] = [];
 
 function stripTrailingSlash(path: string) {
   return path.length > 1 ? path.replace(/\/+$/, "") : path;
@@ -54,7 +56,7 @@ export function localizePath(esPath: string, language: Language): string {
   const prefix = PREFIX_PAIRS.find(([es]) => path.startsWith(es));
   if (prefix) return `${prefix[1]}${path.slice(prefix[0].length)}${suffix}`;
 
-  // Sin traducción (p. ej. páginas legales): se mantiene la española.
+  // Sin traducción: se mantiene la española.
   return `${path}${suffix}`;
 }
 
