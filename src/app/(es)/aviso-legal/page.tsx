@@ -43,7 +43,7 @@ export default function AvisoLegal() {
         <p>Las presentes condiciones se rigen por la legislación española. Para la resolución de cualquier controversia derivada del acceso o uso del sitio web, las partes se someten a los Juzgados y Tribunales de Alicante, con renuncia expresa a cualquier otro fuero que pudiera corresponderles.</p>
       </section>
 
-      <p className="text-gray-500 mt-10">Última actualización: mayo de 2025</p>
+      <p className="text-gray-500 mt-10">Última actualización: diciembre de 2026</p>
     </main>
   );
 }

@@ -99,9 +99,9 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">{t("footer.legal")}</h4>
             <ul className="space-y-3 text-black/80 text-sm">
               <li>
-                <a href="/aviso-legal" hrefLang="es" className="hover:underline">
-                  {t("footer.legalNotice")}{legalSuffix}
-                </a>
+                <Link href={localizePath("/aviso-legal", language)} className="hover:underline">
+                  {t("footer.legalNotice")}
+                </Link>
               </li>
               <li>
                 <a href="/privacidad" hrefLang="es" className="hover:underline">

@@ -22,13 +22,14 @@ const ROUTE_PAIRS: Array<[es: string, en: string]> = [
   ["/alquiler-iluminacion-altea", "/en/lighting-rental-altea"],
   ["/alquiler-iluminacion-calpe", "/en/lighting-rental-calpe"],
   ["/alquiler-iluminacion-javea", "/en/lighting-rental-javea"],
+  ["/aviso-legal", "/en/legal-notice"],
 ];
 
 /** Prefijos de rutas dinámicas: /producto/[slug] <-> /en/product/[slug]. */
 const PREFIX_PAIRS: Array<[es: string, en: string]> = [["/producto/", "/en/product/"]];
 
-/** Páginas que solo existen en español (legales). */
-const SPANISH_ONLY = ["/aviso-legal", "/privacidad", "/cookies"];
+/** Páginas que solo existen en español (privacidad y cookies). */
+const SPANISH_ONLY = ["/privacidad", "/cookies"];
 
 function stripTrailingSlash(path: string) {
   return path.length > 1 ? path.replace(/\/+$/, "") : path;
