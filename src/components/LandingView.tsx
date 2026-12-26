@@ -13,7 +13,8 @@ export type LandingContent = {
     moreLabel?: string;
     items: Array<{ title: string; text: string; href?: string }>;
   };
-  gear: {
+  /** Opcional: las páginas de ciudad no lo usan. */
+  gear?: {
     eyebrow: string;
     title: string;
     text?: string;
@@ -111,7 +112,11 @@ export default function LandingView({ content, lang }: { content: LandingContent
             <h2 className="mb-12 max-w-3xl text-4xl leading-[0.95] sm:text-5xl lg:mb-16 lg:text-6xl">
               {useCases.title}
             </h2>
-            <ol className="grid border-t border-white/15 md:grid-cols-2 lg:grid-cols-4">
+            <ol
+              className={`grid border-t border-white/15 md:grid-cols-2 ${
+                useCases.items.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"
+              }`}
+            >
               {useCases.items.map((useCase, index) => {
                 const inner = (
                   <>
@@ -147,6 +152,7 @@ export default function LandingView({ content, lang }: { content: LandingContent
         </section>
 
         {/* Equipamiento */}
+        {gear && (
         <section className="border-t border-white/10 bg-black text-white">
           <div className="mx-auto max-w-[1580px] px-4 py-20 sm:px-6 lg:px-8">
             <div className="mb-10 max-w-3xl">
@@ -192,6 +198,7 @@ export default function LandingView({ content, lang }: { content: LandingContent
             </Link>
           </div>
         </section>
+        )}
 
         {/* Zona de servicio */}
         <section className="bg-[#f7f7f4] px-4 py-16 text-black sm:px-6 lg:px-8 lg:py-24">

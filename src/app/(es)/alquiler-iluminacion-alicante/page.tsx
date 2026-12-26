@@ -15,8 +15,8 @@ const USE_CASES = [
     text: "Montajes rápidos, color preciso y unidades de reserva para rodajes con horarios ajustados y entregas de agencia.",
   },
   {
-    title: "Cine y series",
-    text: "Focos LED de alta potencia, fresnels y grip para jornadas largas, desde largometrajes hasta series y documentales.",
+    title: "Cine",
+    text: "Focos LED de alta potencia, fresnels y grip para cortometrajes y rodajes de cine, y técnicos que conocen el equipo.",
     href: "/alquiler-iluminacion-rodajes-cine",
   },
   {
@@ -61,7 +61,7 @@ const CONTENT: LandingContent = {
   intro: {
     title: "Quiénes somos",
     paragraphs: [
-      "Con más de 10 años de experiencia, en CLAMP alquilamos equipos de iluminación LED y material de grip para rodajes de cine, series, publicidad y fotografía. Trabajamos con marcas como Aputure, Nanlite, Arri, Manfrotto y Astera, elegidas por su fiabilidad en plató y su control preciso de temperatura de color e intensidad.",
+      "Con más de 10 años de experiencia, en CLAMP alquilamos equipos de iluminación LED y material de grip para rodajes de cine, publicidad y fotografía. Trabajamos con marcas como Aputure, Nanlite, Arri, Manfrotto y Astera, elegidas por su fiabilidad en plató y su control preciso de temperatura de color e intensidad.",
       "No nos limitamos a poner el material en tus manos: si lo necesitas, te conectamos con gaffers, eléctricos y asistentes de foto que conocen el equipo y saben resolver cualquier imprevisto en plató. El objetivo es que la iluminación nunca sea el problema de tu producción.",
     ],
   },

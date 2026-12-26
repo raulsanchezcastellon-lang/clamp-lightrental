@@ -4,7 +4,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Alquiler de Iluminación para Rodajes y Cine en Alicante",
   description:
-    "Alquiler de paneles LED, fresnels y grip para rodajes de cine, TV, publicidad y cortometrajes en Alicante, Murcia y Valencia, con entrega y soporte técnico.",
+    "Alquiler de paneles LED, fresnels y grip para rodajes de cine, publicidad y cortometrajes en Alicante, Murcia y Valencia, con entrega y soporte técnico.",
   path: "/alquiler-iluminacion-rodajes-cine",
 });
 
@@ -14,7 +14,7 @@ const USE_CASES = [
     text: "Equipo flexible y ligero para equipos de rodaje reducidos, con el material justo para no complicar la logística en plató.",
   },
   {
-    title: "Series y producciones para cine y TV",
+    title: "Jornadas largas",
     text: "Paneles de mayor potencia y accesorios pensados para jornadas de rodaje largas, con material de repuesto disponible si la producción lo requiere.",
   },
   {
@@ -46,7 +46,7 @@ const FAQS = [
   },
   {
     q: "¿Me ayudáis a elegir el equipo según el tipo de rodaje?",
-    a: "Claro. Cuéntanos si es un corto, una serie, un anuncio u otro formato, y te proponemos un listado de equipo adaptado antes de confirmar el pedido.",
+    a: "Claro. Cuéntanos si es un corto, un anuncio, una sesión de fotos u otro formato, y te proponemos un listado de equipo adaptado antes de confirmar el pedido.",
   },
   {
     q: "¿Podéis enviar un gaffer, eléctricos o asistentes de foto con el material?",
@@ -56,9 +56,9 @@ const FAQS = [
 
 const CONTENT: LandingContent = {
   hero: {
-    kicker: "Rodajes · Cortometrajes · Cine y TV",
+    kicker: "Rodajes · Cortometrajes · Publicidad",
     title: "Alquiler de iluminación para rodajes y cine",
-    text: "Paneles LED, fresnels y material de grip para cortometrajes, publicidad y producciones de cine y TV, con la potencia y el control que exige cada plano. Entrega y soporte técnico en Alicante, Murcia y Valencia.",
+    text: "Paneles LED, fresnels y material de grip para cortometrajes, publicidad y rodajes de cine, con la potencia y el control que exige cada plano. Entrega y soporte técnico en Alicante, Murcia y Valencia.",
     catalogCta: "Ver catálogo",
     quoteCta: "Pedir presupuesto",
   },
